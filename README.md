@@ -18,7 +18,7 @@ It demonstrates the GitOps principle of maintaining the desired application stat
 
 The application source code, Dockerfile, and CI workflows are maintained in:
 
-[Argo CD React Demo](https://github.com/Piyush5527/argocd-react-demo)
+[Argo CD React Demo](https://github.com/CloudDevOpsHub/argocd-react-demo)
 
 ## Why Separate Repositories?
 
@@ -91,7 +91,7 @@ For local experimentation, Kubernetes can be provided by Minikube, Kind, or Dock
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Piyush5527/argocd-gitops.git
+git clone https://github.com/clouddevopshub/argocd-gitops.git
 cd argocd-gitops
 ```
 
@@ -248,7 +248,7 @@ Ensure the previous container image is still available in the registry.
 Software Developer exploring cloud-native engineering,
 GitOps, Kubernetes, and DevOps.
 
-[GitHub Profile](https://github.com/Piyush5527)
+[GitHub Profile](https://github.com/clouddevopshub)
 
 ---
 
