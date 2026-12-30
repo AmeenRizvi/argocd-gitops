@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: react-app
-          image: ghcr.io/clouddevopshub/argocd-react-demo:b4df6b69af2c15ab90f96515a30cc1cdfecd5124
+          image: ghcr.io/clouddevopshub/argocd-react-demo:cd069b8e0135ba4fef5d19d4b525cafa75753d36
           ports:
             - containerPort: 80
